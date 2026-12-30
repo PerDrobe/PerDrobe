@@ -11,7 +11,7 @@ We are a three-student capstone team working on personalized clothing recommenda
 ## Documents
 
 
-[Project page](https://perdrobe2026-commits.github.io/) · [Project Proposal (PDF)](https://perdrobe2026-commits.github.io/PerDrobe_CMPE491_Project_Proposal.pdf) · [Editable proposal (DOCX)](https://perdrobe2026-commits.github.io/PerDrobe_CMPE491_Project_Proposal.docx)
+[Project page](https://perdrobe.github.io/) · [Project Proposal (PDF)](https://perdrobe.github.io/PerDrobe_CMPE491_Project_Proposal.pdf) · [Editable proposal (DOCX)](https://perdrobe.github.io/PerDrobe_CMPE491_Project_Proposal.docx)
 
 
 ## Team
